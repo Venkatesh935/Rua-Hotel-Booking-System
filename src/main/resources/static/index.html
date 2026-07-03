@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rua | Premium Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Background Orbs -->
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+  <div class="ambient-orb orb-3"></div>
+  <div class="ambient-orb orb-4"></div>
+
+  <header class="navbar">
+    <div class="logo">Rua</div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="admin-login.html">Admin</a>
+      <a href="#contact" class="btn btn-outline">Reserve Table</a>
+    </nav>
+
+    <div class="menu-toggle" id="menuToggle">&#9776;</div>
+  </header>
+
+  <section class="hero-carousel" id="home">
+  
+  <h1 class="hero-main-title">Rua Hotel</h1>
+  <div class="carousel-container">
+    
+    <div class="carousel-slides" id="carouselSlides">
+      <!-- Dynamic Banners will be injected here by script.js -->
+    </div>
+
+    <!-- Bottom Controls -->
+    <div class="carousel-controls">
+      <!-- Progress Indicators -->
+      <div class="carousel-indicators" id="carouselIndicators">
+        <!-- Dynamic Indicators will be injected here by script.js -->
+      </div>
+      
+      <!-- Nav Arrows -->
+      <div class="carousel-nav">
+        <button class="nav-btn prev-btn" id="prevSlide">&#10094;</button>
+        <button class="nav-btn next-btn" id="nextSlide">&#10095;</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hero-about-text">
+    <div class="about-divider"><span>About Hotel</span></div>
+    <p class="hotel-desc">Rua is a premium destination crafted for those who appreciate beautiful ambience, delicious flavors, and quality time. Our space is designed to feel peaceful, stylish, and welcoming for every occasion.</p>
+    <p class="hotel-tagline">Where Ambience Meets Taste</p>
+  </div>
+</section>
+
+  <section class="highlights">
+    <div class="highlight-card">
+      <h3>4.9 ★</h3>
+      <p>Top-rated by happy customers</p>
+    </div>
+
+    <div class="highlight-card">
+      <h3>Luxury Vibe</h3>
+      <p>Calm, aesthetic, and premium dining atmosphere</p>
+    </div>
+
+    <div class="highlight-card">
+      <h3>Family Friendly</h3>
+      <p>Perfect for family dinners, dates, and hangouts</p>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="section-header">
+      <p class="section-tag">Our Services</p>
+      <h2>Designed for Comfort & Convenience</h2>
+    </div>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="icon">🍽</div>
+        <h3>Dine-In</h3>
+        <p>Enjoy a peaceful and aesthetic dine-in experience.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🥡</div>
+        <h3>Takeaway</h3>
+        <p>Order your favorite dishes and pick them up easily.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🛵</div>
+        <h3>No-Contact Delivery</h3>
+        <p>Get delicious food delivered safely to your doorstep.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-preview">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" alt="Restaurant ambience" />
+    </div>
+
+    <div class="about-content">
+      <p class="section-tag">About Rua</p>
+      <h2>A Beautiful Place for Food, Family & Good Vibes</h2>
+      <p>
+        Rua is a newly crafted restaurant space designed to offer
+        a premium yet peaceful dining experience. Guests love our
+        ambience, hospitality, cleanliness, and delicious food.
+      </p>
+      <p>
+        Whether you are planning a family dinner, a casual outing,
+        or a special evening, Rua gives you the perfect setting.
+      </p>
+      <a href="#about" class="btn btn-primary">Explore More</a>
+    </div>
+  </section>
+
+  <section class="about-detailed" id="about">
+    <div class="about-detailed-container">
+      <div class="about-text">
+        <p class="section-tag">About Rua</p>
+        <h2>Luxury Dining with Calm Vibes and Memorable Taste</h2>
+        <p>
+          Rua is a premium restaurant in Rajanukunte, Bengaluru, created for
+          people who love beautiful ambience, delicious food, and quality time
+          with family and friends.
+        </p>
+        <p>
+          Our space is designed to feel peaceful, stylish, and welcoming.
+          Whether it is a relaxed family dinner, a casual evening outing,
+          or a special date night, Rua offers the perfect setting.
+        </p>
+        <p>
+          Guests appreciate our food quality, service, hospitality,
+          cleanliness, and especially the aesthetic vibe that makes every
+          visit feel special.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat-box">
+            <h3>4.9★</h3>
+            <p>Google Rating</p>
+          </div>
+          <div class="stat-box">
+            <h3>35+</h3> 
+            <p>Happy Reviews</p>
+          </div>
+          <div class="stat-box">
+            <h3>100%</h3>
+            <p>Premium Ambience</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-side-card">
+        <div class="about-card">
+          <h3>Why People Love Rua</h3>
+          <ul>
+            <li>Beautiful and peaceful ambience</li>
+            <li>Great food and dining experience</li>
+            <li>Clean and well-maintained space</li>
+            <li>Family-friendly environment</li>
+            <li>Ideal for dinners, dates, and hangouts</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-choose-us">
+    <div class="section-header">
+      <p class="section-tag">Why Choose Us</p>
+      <h2>More Than a Meal, It’s an Experience</h2>
+    </div>
+
+    <div class="choose-grid">
+      <div class="choose-card">
+        <div class="choose-icon">✨</div>
+        <h3>Aesthetic Ambience</h3>
+        <p>A calm, elegant, and modern setting that makes every visit feel comfortable and memorable.</p>
+      </div>
+
+      <div class="choose-card">
+        <div class="choose-icon">🍴</div>
+        <h3>Tasty Food</h3>
+        <p>Delicious dishes prepared to give guests both quality and flavor in every bite.</p>
+      </div>
+
+      <div class="choose-card">
+        <div class="choose-icon">🤝</div>
+        <h3>Warm Hospitality</h3>
+        <p>Friendly service and a welcoming atmosphere that makes guests want to come back again.</p>
+      </div>
+
+      <div class="choose-card">
+        <div class="choose-icon">🧼</div>
+        <h3>Clean Environment</h3>
+        <p>Cleanliness and comfort are part of the experience, making Rua a pleasant place for everyone.</p>
+      </div>
+    </div>
+  </section>
+
+    
+
+  <section class="menu-section" id="menu">
+    <div class="section-header">
+      <p class="section-tag">Our Menu</p>
+      <h2>Explore Our Signature Selections</h2>
+      <p class="menu-subtext">
+        A carefully crafted selection of starters, main course dishes, and refreshing beverages.
+      </p>
+    </div>
+
+    <div class="menu-filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="starters">Starters</button>
+      <button class="filter-btn" data-category="main-course">Main Course</button>
+      <button class="filter-btn" data-category="beverages">Beverages</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+
+  <section class="menu-section" id="bar" style="background: #111a24;">
+    <div class="section-header">
+      <p class="section-tag">The Bar</p>
+      <h2>Explore Our Signature Drinks</h2>
+      <p class="menu-subtext">
+        A carefully crafted selection of wines, cocktails, and spirits.
+      </p>
+    </div>
+
+    <div class="menu-filters">
+      <button class="filter-btn bar-filter-btn active" data-category="all">All</button>
+      <button class="filter-btn bar-filter-btn" data-category="cocktails">Cocktails</button>
+      <button class="filter-btn bar-filter-btn" data-category="wines">Wines</button>
+      <button class="filter-btn bar-filter-btn" data-category="spirits">Spirits</button>
+    </div>
+
+    <div class="menu-grid" id="barGrid"></div>
+  </section>
+
+
+  <section class="gallery-section" id="gallery">
+    <div class="section-header">
+      <p class="section-tag">Our Gallery</p>
+      <h2>Experience the Vibe of Rua</h2>
+      <p class="gallery-subtext">
+        A glimpse of our ambience, food, interiors, and dining experience.
+      </p>
+    </div>
+
+    <div class="gallery-filters">
+      <button class="gallery-filter-btn active" data-gallery="all">All</button>
+      <button class="gallery-filter-btn" data-gallery="ambience">Ambience</button>
+      <button class="gallery-filter-btn" data-gallery="food">Food</button>
+      <button class="gallery-filter-btn" data-gallery="interior">Interior</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryContainer"></div>
+  </section>
+
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightboxClose">&times;</span>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="Preview" />
+  </div>
+
+  <section class="contact-booking-section" id="contact">
+    <div class="section-header">
+      <p class="section-tag">Contact & Reservation</p>
+      <h2>Visit Rua or Book Your Table</h2>
+      <p class="contact-subtext">
+        Plan your visit, find our location, or reserve your table in a few clicks.
+      </p>
+    </div>
+
+    <div class="contact-booking-wrapper">
+      <div class="contact-info-card">
+        <h3>Contact Information</h3>
+
+        <div class="contact-info-item">
+          <span class="contact-label">Location</span>
+          <p>Rajanukunte, Bengaluru, Karnataka 560119</p>
+        </div>
+
+        <div class="contact-info-item">
+          <span class="contact-label">Opening Hours</span>
+          <p>Open daily from 11:30 AM onwards</p>
+        </div>
+
+        <div class="contact-info-item">
+          <span class="contact-label">Services</span>
+          <p>Dine-in, Takeaway, No-contact Delivery</p>
+        </div>
+
+        <div class="contact-info-item">
+          <span class="contact-label">Phone</span>
+          <p>+91 98765 43210</p>
+        </div>
+
+        <div class="contact-info-item">
+          <span class="contact-label">Email</span>
+          <p>hello@ruablr.com</p>
+        </div>
+
+        <div class="contact-action-buttons">
+          <a href="tel:+919353659830" class="btn btn-primary">Call Now</a>
+          <a href="https://maps.google.com/?q=Rajanukunte,Bengaluru" target="_blank" class="btn btn-secondary">Get Directions</a>
+        </div>
+      </div>
+
+      <div class="booking-form-card">
+        <h3>Reserve a Table</h3>
+
+        <form id="bookingForm" class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phoneNumber">Phone Number</label>
+              <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter phone number" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Enter email address" required />
+            </div>
+            <div class="form-group" style="visibility: hidden;">
+              <!-- empty space to keep grid layout -->
+            </div>
+          </div>
+
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookingDate">Date</label>
+              <input type="date" id="bookingDate" name="bookingDate" required />
+            </div>
+
+            <div class="form-group">
+              <label for="bookingTime">Time</label>
+              <input type="time" id="bookingTime" name="bookingTime" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guestCount">Number of Guests</label>
+              <input type="number" id="guestCount" name="guestCount" min="1" max="20" placeholder="e.g. 4" required />
+            </div>
+
+            <div class="form-group">
+              <label for="occasion">Occasion</label>
+              <select id="occasion" name="occasion">
+                <option value="">Select occasion</option>
+                <option value="family-dinner">Family Dinner</option>
+                <option value="date-night">Date Night</option>
+                <option value="birthday">Birthday</option>
+                <option value="casual-visit">Casual Visit</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="specialRequest">Special Request</label>
+            <textarea id="specialRequest" name="specialRequest" rows="4" placeholder="Any special request..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary booking-submit-btn" id="bookingSubmitBtn">
+            Book Now
+          </button>
+
+          <p id="bookingMessage" class="booking-message"></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="map-wrapper">
+      <!-- TO CHANGE THE MAP LOCATION, REPLACE THE 'src' URL IN THE IFRAME BELOW -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d462.8372836536477!2d77.547893!3d13.1751211!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae218cde530367%3A0xb243956391d70abd!2sRua!5e1!3m2!1sen!2sin!4v1774963124463!5m2!1sen!2sin"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <section class="reviews-section" id="reviews">
+    <div class="section-header">
+      <p class="section-tag">Customer Reviews</p>
+      <h2>What Guests Say About Rua</h2>
+      <p class="reviews-subtext">
+        Inspired by real customer feedback praising ambience, food, service, and cleanliness.
+      </p>
+    </div>
+
+    
+    <div class="reviews-grid" id="reviewsGrid">
+      <!-- Hardcoded reviews and dynamic reviews load here -->
+      
+      <div class="review-card">
+        <div class="review-top">
+          <h3>Local Guide</h3>
+          <span>★★★★★</span>
+        </div>
+        <p class="review-time">A month ago</p>
+        <p class="review-text">
+          Ambience is one of the best in the area. Service is excellent and
+          the food is great. A very promising dining place with a beautiful setup.
+        </p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-top">
+          <h3>Sahana</h3>
+          <span>★★★★★</span>
+        </div>
+        <p class="review-time">A month ago</p>
+        <p class="review-text">
+          Beautiful and peaceful place to enjoy dinner with family. Great food,
+          amazing ambience, and a perfect dine-in experience.
+        </p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-top">
+          <h3>Nikitha Hegde</h3>
+          <span>★★★★★</span>
+        </div>
+        <p class="review-time">2 weeks ago</p>
+        <p class="review-text">
+          Very sweet people, good food, and most importantly everything looks
+          clean and well maintained. Definitely recommended.
+        </p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-top">
+          <h3>Guest Feedback</h3>
+          <span>★★★★★</span>
+        </div>
+        <p class="review-time">Recent review</p>
+        <p class="review-text">
+          Awesome food and service with a very good environment and ambience.
+          A calm and aesthetic place with great vibes.
+        </p>
+      </div>
+    </div>
+    
+    <div class="review-form-container" style="margin-top: 50px; background: #17212d; padding: 40px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.05);">
+      <h3 style="color: #c9a063; margin-bottom: 20px;">Leave a Review</h3>
+      <form id="reviewForm" class="booking-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" id="reviewName" required placeholder="Your Name" />
+          </div>
+          <div class="form-group">
+            <label>Rating</label>
+            <div class="star-rating" id="starRating">
+              <span data-value="1" class="active">★</span>
+              <span data-value="2" class="active">★</span>
+              <span data-value="3" class="active">★</span>
+              <span data-value="4" class="active">★</span>
+              <span data-value="5" class="active">★</span>
+            </div>
+            <input type="hidden" id="reviewRating" value="5" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Comment</label>
+          <textarea id="reviewComment" rows="3" required placeholder="Tell us about your experience..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit Review</button>
+        <p id="reviewMessage" style="margin-top:10px;"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Rua Restaurant. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

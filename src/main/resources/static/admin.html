@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rua Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">Rua Admin</div>
+
+    <nav class="sidebar-nav">
+      <a href="#dashboard" class="active">Dashboard</a>
+      <a href="#bookings">Bookings</a>
+      <a href="#menu-management">Menu</a>
+      <a href="#bar-management">Bar</a>
+      <a href="#gallery-management">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#settings">Settings</a>
+      <p id="refreshStatus" class="refresh-status"></p>
+    </nav>
+  </aside>
+
+  <main class="admin-main">
+
+    <header class="admin-topbar">
+      <h1>Admin Dashboard</h1>
+      <button class="logout-btn" id="logoutBtn">Logout</button>
+    </header>
+
+    <section class="dashboard-section" id="dashboard">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3 id="totalBookings">0</h3>
+          <p>Total Bookings</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="todayBookings">0</h3>
+          <p>Today’s Bookings</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="menuItems">0</h3>
+          <p>Menu Items</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="galleryCount">0</h3>
+          <p>Gallery Images</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="reviewCount">0</h3>
+          <p>Total Reviews</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="admin-card" id="bookings">
+      <div class="card-header">
+        <h2>Recent Bookings</h2>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+          <tr>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Guests</th>
+            <th>Occasion</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+          </thead>
+          <tbody id="bookingTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="admin-card" id="menu-management">
+      <div class="card-header">
+        <h2>Menu Management</h2>
+      </div>
+
+      <form class="admin-form" id="menuForm" enctype="multipart/form-data">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="itemName">Item Name</label>
+            <input type="text" id="itemName" placeholder="Enter item name" />
+          </div>
+          <div class="form-group">
+            <label for="itemCategory">Category</label>
+            <select id="itemCategory">
+              <option value="">Select category</option>
+              <option value="starters">Starters</option>
+              <option value="main-course">Main Course</option>
+              <option value="beverages">Beverages</option>
+              
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="itemPrice">Price</label>
+            <input type="number" id="itemPrice" placeholder="Enter price" />
+          </div>
+
+          <div class="form-group">
+            <label for="itemBadge">Badge</label>
+            <input type="text" id="itemBadge" placeholder="Items at ₹49 / Special / Popular" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="itemDescription">Description</label>
+          <textarea id="itemDescription" rows="4" placeholder="Enter description"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="menuImage">Upload Menu Image</label>
+          <input type="file" id="menuImage" accept="image/*" />
+        </div>
+
+        <button type="submit" class="admin-btn" id="menuSubmitBtn">Add Menu Item</button>
+        <p id="menuMessage" class="form-message"></p>
+      </form>
+
+      <div class="manage-list-section">
+        <h3>Manage Menu Items</h3>
+
+        <div class="manage-toolbar">
+          <input type="text" id="menuSearchInput" class="manage-search" placeholder="Search menu item...">
+
+          <select id="menuFilterCategory" class="manage-filter">
+            <option value="all">All Categories</option>
+            <option value="starters">Starters</option>
+            <option value="main-course">Main Course</option>
+            <option value="beverages">Beverages</option>
+            
+          </select>
+        </div>
+
+        <div id="menuAdminList" class="manage-grid"></div>
+      </div>
+    </section>
+
+    <section class="admin-card" id="bar-management">
+      <div class="card-header">
+        <h2>Bar Management</h2>
+      </div>
+
+      <form class="admin-form" id="barForm" enctype="multipart/form-data">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="barName">Drink Name</label>
+            <input type="text" id="barName" placeholder="Enter drink name" />
+          </div>
+          <div class="form-group">
+            <label for="barCategory">Category</label>
+            <select id="barCategory">
+              <option value="">Select category</option>
+              <option value="cocktails">Cocktails</option>
+              <option value="wines">Wines</option>
+              <option value="spirits">Spirits</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="barPrice">Price</label>
+            <input type="number" id="barPrice" placeholder="Enter price" />
+          </div>
+
+          <div class="form-group">
+            <label for="barBadge">Badge</label>
+            <input type="text" id="barBadge" placeholder="Special / Premium" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="barDescription">Description</label>
+          <textarea id="barDescription" rows="4" placeholder="Enter description"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="barImage">Upload Drink Image</label>
+          <input type="file" id="barImage" accept="image/*" />
+        </div>
+
+        <button type="submit" class="admin-btn" id="barSubmitBtn">Add Bar Item</button>
+        <p id="barMessage" class="form-message"></p>
+      </form>
+
+      <div class="manage-list-section">
+        <h3>Manage Bar Items</h3>
+
+        <div class="manage-toolbar">
+          <input type="text" id="barSearchInput" class="manage-search" placeholder="Search drink...">
+
+          <select id="barFilterCategory" class="manage-filter">
+            <option value="all">All Categories</option>
+            <option value="cocktails">Cocktails</option>
+            <option value="wines">Wines</option>
+            <option value="spirits">Spirits</option>
+          </select>
+        </div>
+
+        <div id="barAdminList" class="manage-grid"></div>
+      </div>
+    </section>
+
+    <section class="admin-card" id="gallery-management">
+      <div class="card-header">
+        <h2>Gallery Management</h2>
+      </div>
+
+      <form class="admin-form" id="galleryForm" enctype="multipart/form-data">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="galleryTitle">Image Title</label>
+            <input type="text" id="galleryTitle" placeholder="Enter image title" />
+          </div>
+
+          <div class="form-group">
+            <label for="imageCategory">Category</label>
+            <select id="imageCategory">
+              <option value="">Select category</option>
+              <option value="ambience">Ambience</option>
+              <option value="food">Food</option>
+              <option value="interior">Interior</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="galleryImage">Upload Image</label>
+          <input type="file" id="galleryImage" accept="image/*" />
+        </div>
+
+        <button type="submit" class="admin-btn" id="gallerySubmitBtn">Add Gallery Item</button>
+        <button type="button" class="admin-btn cancel-edit-btn" id="galleryCancelBtn">Cancel Edit</button>
+        <p id="galleryMessage" class="form-message"></p>
+      </form>
+
+      <div class="manage-list-section">
+        <h3>Uploaded Images</h3>
+        <div id="galleryAdminList" class="gallery-admin-grid"></div>
+      </div>
+    </section>
+
+    
+    <section class="admin-card" id="reviews">
+      <div class="card-header">
+        <h2>Review Management</h2>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+          <tr>
+            <th>Customer</th>
+            <th>Rating</th>
+            <th>Comment</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+          </thead>
+          <tbody id="reviewTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="admin-card" id="settings">
+      <div class="card-header">
+        <h2>Settings</h2>
+      </div>
+
+      <div class="settings-box">
+        <p><strong>Restaurant Name:</strong> Rua</p>
+        <p><strong>Location:</strong> Rajanukunte, Bengaluru, Karnataka 560119</p>
+        <p><strong>Admin Email:</strong> admin@ruablr.com</p>
+      </div>
+    </section>
+
+  
+      <!-- Banners Section -->
+      <section id="banners-section" class="admin-section">
+        <h2>Manage Banners</h2>
+        
+        <div class="form-card">
+          <h3>Add New Banner</h3>
+          <form id="bannerForm" enctype="multipart/form-data">
+            <div class="form-group">
+              <label>Tag (e.g., Premium Dining)</label>
+              <input type="text" id="bannerTag" required />
+            </div>
+            <div class="form-group">
+              <label>Title</label>
+              <input type="text" id="bannerTitle" required />
+            </div>
+            <div class="form-group">
+              <label>Description</label>
+              <textarea id="bannerDescription" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+              <label>Banner Image</label>
+              <input type="file" id="bannerImage" accept="image/*" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Upload Banner</button>
+          </form>
+        </div>
+
+        <div class="table-card" style="margin-top: 30px;">
+          <h3>Existing Banners</h3>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Image</th>
+                <th>Title</th>
+                <th>Tag</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="bannersTableBody">
+              <!-- Banners will be loaded here -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+</div>
+
+<div id="toastContainer" class="toast-container"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>
